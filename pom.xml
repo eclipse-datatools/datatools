@@ -19,7 +19,7 @@
  
     <maven-resources-version>2.6</maven-resources-version>
 
-    <cbi-plugins.version>1.5.7</cbi-plugins.version>
+    <cbi-plugins.version>1.5.8</cbi-plugins.version>
     <cbi-repo.url>https://repo.eclipse.org/content/repositories/cbi-releases/</cbi-repo.url>
 
     <!-- baseline check URLs: skip with -DskipBaselineComparison=true and/or -Dtycho.baseline=disable -->
@@ -100,7 +100,7 @@
               <classifier>org.eclipse.datatools.tp</classifier>
             </artifact>
           </target>
-          <executionEnvironment>JavaSE-21</executionEnvironment>
+          <executionEnvironment>JavaSE-25</executionEnvironment>
           <environments>
             <environment>
               <os>win32</os>

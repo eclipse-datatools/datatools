@@ -36,11 +36,23 @@
       <unit id="junit-platform-suite-engine" version="0.0.0"/>
       <unit id="junit-vintage-engine" version="0.0.0"/>
       <unit id="org.apache.ant" version="0.0.0"/>
-      <unit id="org.apache.aries.spifly.dynamic.bundle" version="0.0.0"/>
+      <unit id="org.apache.batik.anim" version="0.0.0"/>
+      <unit id="org.apache.batik.awt.util" version="0.0.0"/>
+      <unit id="org.apache.batik.bridge" version="0.0.0"/>
+      <unit id="org.apache.batik.codec" version="0.0.0"/>
       <unit id="org.apache.batik.constants" version="0.0.0"/>
       <unit id="org.apache.batik.css" version="0.0.0"/>
+      <unit id="org.apache.batik.dom" version="0.0.0"/>
+      <unit id="org.apache.batik.dom.svg" version="0.0.0"/>
+      <unit id="org.apache.batik.ext" version="0.0.0"/>
+      <unit id="org.apache.batik.gvt" version="0.0.0"/>
       <unit id="org.apache.batik.i18n" version="0.0.0"/>
+      <unit id="org.apache.batik.parser" version="0.0.0"/>
+      <unit id="org.apache.batik.script" version="0.0.0"/>
+      <unit id="org.apache.batik.svggen" version="0.0.0"/>
+      <unit id="org.apache.batik.transcoder" version="0.0.0"/>
       <unit id="org.apache.batik.util" version="0.0.0"/>
+      <unit id="org.apache.batik.xml" version="0.0.0"/>
       <unit id="org.apache.commons.commons-logging" version="0.0.0"/>
       <unit id="org.apache.felix.gogo.command" version="0.0.0"/>
       <unit id="org.apache.felix.gogo.runtime" version="0.0.0"/>
@@ -78,7 +90,6 @@
       <unit id="org.eclipse.emf.query" version="0.0.0"/>
       <unit id="org.eclipse.emf.query.ocl.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.equinox.http.service.api" version="0.0.0"/>
-      <unit id="org.eclipse.equinox.slf4j" version="0.0.0"/>
       <unit id="org.eclipse.gef.feature.group" version="0.0.0"/>
       <unit id="org.eclipse.jetty.ee8.security" version="0.0.0"/>
       <unit id="org.eclipse.jetty.ee8.server" version="0.0.0"/>
@@ -100,7 +111,6 @@
       <unit id="org.mortbay.jasper.mortbay-apache-el" version="0.0.0"/>
       <unit id="org.mortbay.jasper.mortbay-apache-jsp" version="0.0.0"/>
       <unit id="org.objectweb.asm" version="0.0.0"/>
-      <unit id="org.objectweb.asm.commons" version="0.0.0"/>
       <unit id="org.objectweb.asm.tree" version="0.0.0"/>
       <unit id="org.objectweb.asm.tree.analysis" version="0.0.0"/>
       <unit id="org.objectweb.asm.util" version="0.0.0"/>
@@ -134,13 +144,14 @@
       <unit id="org.sat4j.pb" version="0.0.0"/>
       <unit id="org.tukaani.xz" version="0.0.0"/>
       <unit id="slf4j.api" version="0.0.0"/>
+      <unit id="slf4j.simple" version="0.0.0"/>
       <repository location="https://download.eclipse.org/cbi/updates/license"/>
       <repository location="https://download.eclipse.org/modeling/emf/emf/builds/milestone/latest"/>
       <repository location="https://download.eclipse.org/modeling/emf/query/updates/releases"/>
       <repository location="https://download.eclipse.org/modeling/mdt/ocl/updates/releases/latest"/>
       <repository location="https://download.eclipse.org/tools/gef/classic/releases/latest"/>
       <repository location="https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/milestone/latest"/>
-      <repository location="https://download.eclipse.org/eclipse/updates/4.40/R-4.40-202606010713"/>
+      <repository location="https://download.eclipse.org/eclipse/updates/I-builds"/>
     </location>
   </locations>
 </target>
