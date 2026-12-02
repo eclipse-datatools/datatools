@@ -234,6 +234,16 @@
   </setupTask>
   <setupTask
       xsi:type="setup:VariableTask"
+      name="eclipse.target.platform"
+      value="None"
+      storageURI="scope://Workspace"
+      label="Target Platform">
+    <annotation
+        source="http://www.eclipse.org/oomph/setup/GlobalVariable"/>
+    <description>Choose the compatibility level of the target platform</description>
+  </setupTask>
+  <setupTask
+      xsi:type="setup:VariableTask"
       name="eclipse.api.baseline.target.platform"
       value="${eclipse.target.platform.latest.released}"
       storageURI="scope://Workspace"
@@ -374,6 +384,8 @@
       <requirement
           name="org.eclipse.license.feature.group"/>
       <requirement
+          name="slf4j.simple"/>
+      <requirement
           name="*"/>
       <sourceLocator
           rootFolder="${git.clone.datatools.location}"
@@ -396,6 +408,8 @@
             url="https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/milestone/latest"/>
         <repository
             url="https://download.eclipse.org/cbi/updates/license"/>
+        <repository
+            url="https://download.eclipse.org/eclipse/updates/I-builds"/>
       </repositoryList>
     </targlet>
   </setupTask>

@@ -33,7 +33,7 @@
                   <goal>eclipse-run</goal>
                 </goals>
                 <configuration>
-                  <executionEnvironment>JavaSE-21</executionEnvironment>
+                  <executionEnvironment>JavaSE-25</executionEnvironment>
                   <dependencies>
                     <dependency>
                       <artifactId>org.eclipse.justj.p2</artifactId>
@@ -81,6 +81,8 @@
                     org.eclipse.datatools.sdk.feature.
                     -excluded-categories-pattern
                     .*\.(deps|dtp-sources)
+                    -summary-iu-pattern
+                    .*(?&lt;!\.source|\.feature\.group|\.feature\.jar|a\.jre\.javase)
                     -commit
                     ${git.commit.url}${git.commit}
                     -target-url
